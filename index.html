@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diogo market's - mercado do seu Diogo.">
+  <title>Diogo market's</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio">Diogo <span>market's</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#loja">Loja</a>
+      <a href="#contato">Contato</a>
+      <a href="#login">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">O mercado do seu Diogo</p>
+        <h1>Qualidade e economia pertinho de você.</h1>
+        <p>Encontre seus produtos favoritos com praticidade.</p>
+        <a class="hero-button" href="#loja">Ver produtos</a>
+      </div>
+      <div class="hero-mark" aria-hidden="true">DM</div>
+    </section>
+
+    <section class="store-section" id="loja">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Nossa seleção</p>
+          <h2>Produtos</h2>
+        </div>
+        <span class="product-count" id="product-count">6 produtos</span>
+      </div>
+
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" placeholder="Pesquisar alimentos..." aria-label="Pesquisar alimentos">
+        <button id="clear-search" type="button" aria-label="Limpar pesquisa">×</button>
+      </label>
+
+      <div class="product-list" id="product-list">
+        <article class="product-card" data-name="Arroz">
+          <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=240&h=200&fit=crop" alt="Arroz branco em uma tigela">
+          <div class="product-info"><h3>Arroz 5 kg</h3><p class="price">R$ 24,90</p></div>
+          <button class="buy-button" data-product="Arroz 5 kg" data-price="24.90">Comprar</button>
+        </article>
+        <article class="product-card" data-name="Feijão">
+          <img src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?w=240&h=200&fit=crop" alt="Feijão em uma tigela">
+          <div class="product-info"><h3>Feijão 1 kg</h3><p class="price">R$ 8,49</p></div>
+          <button class="buy-button" data-product="Feijão 1 kg" data-price="8.49">Comprar</button>
+        </article>
+        <article class="product-card" data-name="Leite">
+          <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=240&h=200&fit=crop" alt="Copo de leite">
+          <div class="product-info"><h3>Leite 1 L</h3><p class="price">R$ 4,79</p></div>
+          <button class="buy-button" data-product="Leite 1 L" data-price="4.79">Comprar</button>
+        </article>
+        <article class="product-card" data-name="Maçã">
+          <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=240&h=200&fit=crop" alt="Maçãs vermelhas">
+          <div class="product-info"><h3>Maçã (kg)</h3><p class="price">R$ 7,99</p></div>
+          <button class="buy-button" data-product="Maçã (kg)" data-price="7.99">Comprar</button>
+        </article>
+        <article class="product-card" data-name="Pão">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=240&h=200&fit=crop" alt="Pães fresquinhos">
+          <div class="product-info"><h3>Pão francês (kg)</h3><p class="price">R$ 13,90</p></div>
+          <button class="buy-button" data-product="Pão francês (kg)" data-price="13.90">Comprar</button>
+        </article>
+        <article class="product-card" data-name="Ovos">
+          <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=240&h=200&fit=crop" alt="Ovos frescos">
+          <div class="product-info"><h3>Ovos (dúzia)</h3><p class="price">R$ 10,50</p></div>
+          <button class="buy-button" data-product="Ovos (dúzia)" data-price="10.50">Comprar</button>
+        </article>
+      </div>
+      <p class="empty-message" id="empty-message" hidden>Nenhum produto encontrado. Tente outra pesquisa.</p>
+      <p class="cart-status" id="cart-status" aria-live="polite">Sua sacola está vazia.</p>
+    </section>
+
+    <section class="comments-section">
+      <p class="eyebrow">Quem compra recomenda</p>
+      <h2>Comentários</h2>
+      <div class="comments-grid">
+        <article class="comment-card">
+          <div class="avatar">MA</div>
+          <div><h3>Mariana Alves <span>★★★★★</span></h3><p>“Ótimo atendimento e produtos de qualidade. Sempre encontro o que preciso!”</p><small>Cliente fictícia</small></div>
+        </article>
+        <article class="comment-card">
+          <div class="avatar">RC</div>
+          <div><h3>Rafael Costa <span>★★★★★</span></h3><p>“Preços bons e tudo muito organizado. Recomendo!”</p><small>Cliente fictício</small></div>
+        </article>
+        <article class="comment-card">
+          <div class="avatar">JS</div>
+          <div><h3>Juliana Santos <span>★★★★☆</span></h3><p>“Gosto da praticidade e da variedade de produtos.”</p><small>Cliente fictícia</small></div>
+        </article>
+      </div>
+      <p class="demo-note">Os comentários acima são exemplos fictícios para demonstração.</p>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <h2>Contato</h2>
+      <p>Tem alguma dúvida? Fale com o Mercado do seu Diogo.</p>
+      <a href="mailto:contato@diogomarkets.example">contato@diogomarkets.example</a>
+    </section>
+
+    <section class="login-section" id="login">
+      <h2>Área do cliente</h2>
+      <p>Entre na sua conta para acompanhar seus pedidos.</p>
+      <form id="login-form">
+        <input type="email" placeholder="Seu e-mail" aria-label="Seu e-mail" required>
+        <input type="password" placeholder="Sua senha" aria-label="Sua senha" required>
+        <button class="buy-button" type="submit">Entrar</button>
+      </form>
+      <p class="form-message" id="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Diogo market's. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
